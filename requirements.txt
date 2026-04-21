@@ -6,3 +6,5 @@ lightgbm
 cvxpy
 matplotlib
 pyyaml
+yfinance
+tqdm
